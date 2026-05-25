@@ -1,0 +1,9 @@
+#!/bin/bash
+# add_bash: bash 산술연산을 사용하여 합 계산
+
+sum=0
+for arg in "$@"
+do
+    (( sum += arg ))
+done
+echo $sum
