@@ -1,0 +1,9 @@
+#!/bin/sh
+# add: 모든 인수의 합을 계산하여 출력
+
+sum=0
+for arg in "$@"
+do
+    sum=$(expr $sum + $arg)
+done
+echo $sum
